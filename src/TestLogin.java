@@ -5,9 +5,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 
 public class TestLogin {
     public static void main(String[] args) {
-
         WebDriver driver = new ChromeDriver();
-
         String path = System.getProperty("user.dir") + "/login.html";
         driver.get("file:///" + path);
 
@@ -15,7 +13,7 @@ public class TestLogin {
         WebElement password = driver.findElement(By.id("password"));
         WebElement button = driver.findElement(By.tagName("button"));
 
-        username.sendKeys("admin");
+        username.sendKeys("admin" );
         password.sendKeys("1234");
         button.click();
 
